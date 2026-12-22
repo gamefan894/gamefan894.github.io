@@ -1,8 +1,0 @@
-{
-      "关系": ["delegate_permission/common.handle_all_urls"],
-      "目标": {
-        "命名空间": "android_app",
-        "包名称": "io.github.gamefan894.twa",
-        "sha256_cert_fingerprints": ["CB:21:57:4D:B2:6C:01:10:4E:42:55:E9:7E:7C:1A:F5:F5:E6:DD:E6:EB:34:F3:A9:23:0F:EB:DA:D7:9C:77:AD"]
-      }
-    }]
